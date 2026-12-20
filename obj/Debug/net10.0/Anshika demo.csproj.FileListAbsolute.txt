@@ -1,0 +1,14 @@
+C:\Users\AJ\Documents\Anshika demo\bin\Debug\net10.0\Anshika demo.exe
+C:\Users\AJ\Documents\Anshika demo\bin\Debug\net10.0\Anshika demo.deps.json
+C:\Users\AJ\Documents\Anshika demo\bin\Debug\net10.0\Anshika demo.runtimeconfig.json
+C:\Users\AJ\Documents\Anshika demo\bin\Debug\net10.0\Anshika demo.dll
+C:\Users\AJ\Documents\Anshika demo\bin\Debug\net10.0\Anshika demo.pdb
+C:\Users\AJ\Documents\Anshika demo\obj\Debug\net10.0\Anshika demo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\AJ\Documents\Anshika demo\obj\Debug\net10.0\Anshika demo.AssemblyInfoInputs.cache
+C:\Users\AJ\Documents\Anshika demo\obj\Debug\net10.0\Anshika demo.AssemblyInfo.cs
+C:\Users\AJ\Documents\Anshika demo\obj\Debug\net10.0\Anshika demo.csproj.CoreCompileInputs.cache
+C:\Users\AJ\Documents\Anshika demo\obj\Debug\net10.0\Anshika demo.dll
+C:\Users\AJ\Documents\Anshika demo\obj\Debug\net10.0\refint\Anshika demo.dll
+C:\Users\AJ\Documents\Anshika demo\obj\Debug\net10.0\Anshika demo.pdb
+C:\Users\AJ\Documents\Anshika demo\obj\Debug\net10.0\Anshika demo.genruntimeconfig.cache
+C:\Users\AJ\Documents\Anshika demo\obj\Debug\net10.0\ref\Anshika demo.dll

@@ -1,0 +1,685 @@
+ table *{
+  font-family: 'Franklin Gothic Medium';
+  background-color: aqua;
+ }
+ h1 {
+  color: aquamarine;
+  background-blend-mode: color-burn;
+  text-align: right;
+  border: solid;
+  width: 50%;
+  letter-spacing: 10px;
+  text-transform: uppercase;
+} 
+h2 {
+  text-align: end;
+  font-weight: 400;
+  text-decoration: wavy red underline;
+}
+h3 {
+    text-decoration: double blueviolet overline;
+} 
+a {
+    text-decoration: none;
+}
+p1 {
+    line-height: 2.5;
+}
+p2 {
+   font-family:  sans-serif;
+} 
+ /* id selector 
+#login {
+ background-color: blueviolet;
+ color: aliceblue;
+}
+#myId  /*div[id="myId"] 
+p {
+  color: brown; 
+}
+/* class selector 
+.upvote {
+  background-color: green;
+  color:aliceblue ;
+} 
+/* p a {
+  color:rgb(35, 4, 65);
+  background-color: rgb(204, 71, 171);
+} 
+ /* descendant selector 
+.post a {
+  color:rgb(35, 4, 65);
+  background-color: rgb(204, 71, 171);
+}
+nav ul li a {
+  color: chartreuse;
+}
+p+h3 {
+  text-decoration: underline;
+}
+h1,h3 {
+  color:#b92b27;
+}
+/* sibling combinator 
+.upvote + button{
+  background-color: cornflowerblue;
+  color: crimson;
+} 
+/* childern spans
+div > input {
+  background-color: darksalmon;
+}
+/* attribute selecter 
+input[type="text"] {
+  color: red;
+}
+input[type="text"] {
+  color: rgb(10, 104, 10);
+}
+input[type] {
+  background-color: ghostwhite;
+}
+/* psedo class 
+button:hover {
+  background-color: black;
+  color: bisque;
+}
+h3:hover {
+  text-decoration: none;
+} 
+button:active {
+  background-color: hotpink;
+  color: azure;
+}
+p:active {
+ font-weight: bold;
+ color:green;
+}
+input[type="radio"]:checked+label {
+  color: red;
+  font-weight: bold;
+}
+.post:nth-of-type(2) {
+  background-color: blanchedalmond;
+}
+div:nth-of-type(1n) {
+  background-color: blanchedalmond;
+}
+/* pseudo elements
+h1::first-letter {
+  color: blueviolet;
+}
+p::selection {
+  background-color: rgb(199,192,58);
+} 
+/* #searchbtn {
+  background-color: black;
+  color: whitesmoke;
+}
+ #login,#register {
+  background-color: aqua;
+} 
+.userbtn { 
+  background-color: burlywood !important;
+} 
+/* div {
+  background-color: yellowgreen;
+}
+form {
+  background-color: chartreuse;
+}
+input {
+  background-color: inherit;
+} 
+/* h1 {
+  text-align: center;
+  border: 2px dashed green;
+  border-radius: 15px;
+}
+div {
+  text-align: center;
+  width: 500px;
+  height: 200px;
+  padding: 15px; 
+  background-color: darksalmon; 
+  border-width: 5px;
+  border-style: solid;
+  border-color: yellow;
+  border-radius: 12px;
+  border-top-right-radius: 50px; 
+  margin: 50px;
+} 
+button {
+   border: 2px dashed red;
+   border-radius: 10px;
+   padding-left: 25px;
+   padding-right: 25px;
+   background-color: chartreuse;
+}
+ /* padding-left: 50px;
+  border-left-color: blue;
+  border-left-style: dashed;
+  border-top: 5px dashed blueviolet;
+/* #outer {
+  height: 210px;
+  width: 75px;
+  border: 4px solid red;
+}
+.inner {
+  height: 50px;
+  width: 50px;
+  border: 4px solid red;
+  margin: 10px;
+  border-radius: 50%;
+}
+#yellow {
+  background-color: yellow;
+}
+#green {
+  background-color: green;
+}
+#blue{
+  background-color: blue;
+} 
+/* display use for block to inline & inline to block
+h2 {
+  display: inline; 
+  background-color: aquamarine;
+}
+span {
+  display: block;
+  background-color: darkgoldenrod;
+} 
+/* span {
+  border: 2px solid blue;
+  padding: 50px;
+  margin:20px;
+} 
+/* div {
+  height: 200px;
+  width: 200px;
+  background-color: darkolivegreen;
+  border: 5px solid brown;
+  margin: 7px;
+  display: inline-block;
+}
+#third {
+  display: none;
+} 
+/* h1 {
+  border: 2px solid black;
+  width: 33.33%;
+}
+#outer {
+  height: 400px;
+  width: 400px;
+  background-color: brown;
+  margin: 50px;
+  font-size: 10px;
+}
+#inner {
+  height: 100px;
+  width: 100px;
+  background-color: coral;
+  margin-left: 10%;
+  font-size: 3em;
+  padding: 1em;
+} 
+button {
+  font-size: 50px;
+  border-radius:15px;
+  border: 5px solid green;
+  padding-left: 1em;
+  padding-right: 1em;
+}  
+/* section {
+  font-size: 15px;
+}
+div {
+  font-size: 2rem;
+} 
+/* div {
+  height:200px;
+  width:200px;
+  background-color: #4dff00ff;
+}
+#opacity {
+  background-color: #ffa511;
+  opacity: 0;
+} */
+/* div {
+  height:200px;
+  width:200px;
+  background-color: #4dff00ff;
+  transition-duration: 2s;
+}
+div:hover {
+  background-color: black;
+  border-radius: 50%;
+} 
+/* div {
+  height: 100px;
+  width: 100px;
+  background-color: blueviolet;
+  margin: 0 auto;
+  margin-top: 20px;
+  transition: margin-top 2s ease-in-out 0.2s;
+}
+div:hover {
+  margin-top: 400px;
+  background-color: cornflowerblue;
+} 
+/* section {
+  margin-top: 100px;
+}
+div {
+  width: 200px;
+  height:50px;
+  text-align: center;
+  background-color: #FFAEBC;
+  border: 2px solid #A0E7E5;
+  margin: 10px auto;
+}
+div:nth-of-type(2n) {
+  background-color: #B4F8C8;
+}
+div:nth-of-type(3n) {
+  background-color: #FBE7C6;
+}
+div:nth-of-type(6n) {
+  background-color:#2bb8b3;
+}
+#one {
+  transform: rotate(-45deg);
+}
+#two {
+  transform:scale(1.5);
+}
+#three {
+  transform:scale(0.5,2)
+}
+#four {
+  transform:scaleX(5)
+}
+#five {
+  transform:translateX(-100px);
+}
+#six {
+  transform:rotate(30deg) translatex(150px);
+} 
+/* .container {
+  width: 500px;
+  height:500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  background-color: #FFAEBC;
+  margin: 10px auto;
+  background-image: url("backgroundimg.jpg");
+  background-size: cover;
+  color: rgba(207, 42, 42, 0.651);
+} 
+/* .card {
+  width: 150px;
+  height: 200px;
+  border: 2px solid red;
+  display: inline-block;
+  border-radius: 5px;
+  margin: 10px;
+  box-shadow: 0 4px 8px red;
+  transition: 2s;
+} 
+.desc {
+  padding: 0 2px 0 px;
+}
+img {
+  height: 120px;
+  width: 150px;
+  border-radius: 5px 5px 0 0;
+}
+.card:hover {
+  box-shadow: 0 8px 16px gold;
+} */
+/* div {
+  height: 100px;
+  width: 100px;
+  background-color: chartreuse;
+  text-align: center;
+  border: 3px solid black;
+  margin: 20px;
+  display: inline-block;
+}
+#static {
+  background-color: yellow;
+  position: static;
+  top: 100px;
+  left: 100px;
+}
+#relative {
+  background-color: yellow;
+  position: relative;
+  top: 100px;
+  left: 100px;
+}
+#absolute {
+  background-color: yellow;
+  position: absolute;
+  top: 100px;
+  left: 100px;
+}
+#fixed {
+  background-color: yellow;
+  position: fixed;
+  top: 100px;
+  left: 100px;
+} 
+/* .face {
+  width: 400px;
+  height: 400px;
+  background-color: #ffa511;
+  border-radius: 50%;
+}
+.mouth {
+  width: 200px;
+  height: 75px;
+  background-color: brown;
+  border-radius: 0 0 50px 50px;
+  position:absolute;
+  top: 250px;
+  left: 100px;
+}
+.left-eyes, 
+.right-eyes {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: black;
+  display: inline-block;
+  position: absolute;
+  left: 100px;
+  top: 100px;
+}
+.right-eyes {
+  left: 250px;
+} */
+/* h1 {
+  text-align: center;
+}
+.container {
+  width: 800px;
+  height: 200px;
+  margin: 10px;
+  padding: 10px;
+  border: 5px solid black; 
+  display: flex;
+  flex-direction: row;
+}
+.box {
+  width: 200px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  font-size: 1.5em;
+}
+div[id="violet"] {
+  background-color: violet;
+}
+div[id="indigo"] {
+  background-color: indigo;
+}
+div[id="blue"] {
+  background-color: blue;
+}
+div[id="green"] {
+  background-color: green;
+}
+div[id="yellow"] {
+  background-color: yellow;
+}
+div[id="orange"] {
+  background-color: orange;
+}
+div[id="red"] {
+  background-color: red;
+} 
+/* .container {
+  width: 600px;
+  height: 300px;
+  background-color:yellow;
+  display: inline-grid;
+  /*( grid-template-rows: 60px 60px 60px 60px 60px;
+  grid-template-columns: 200px 200px 200px; 
+  row-gap: 10px;
+  column-gap: 30px; )
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+  grid-template-columns: repeat(3,1fr);
+  grid-gap:10px;
+  /*(justify-items: center;
+  align-items: center;) 
+  place-items: center;
+}
+.item {
+  width: 100px;
+  height: 50px;
+  background-color: greenyellow;
+  border-color: black;
+  text-align: center;
+} 
+.one {
+  place-self: start;
+}
+/* .one { 
+  justify-self: end;
+  align-self: start;
+  (grid-column-start: 1;
+  grid-column-end: 3; )
+  grid-column: 1/ span 3;
+}
+.two {
+  grid-row: 1/4;
+} 
+/* .box {
+  height: 100px;
+  width: 300px;
+  background-color:fuchsia;
+  (animation-name: widthAnimate;
+  animation-duration: 3s;
+  animation-timing-function: ease-in;
+  animation-delay: 0s;
+  animation-iteration-count: infinite;
+  animation-direction: normal;) 
+  animation: colAnimate 3s ease-in 0s infinite normal;
+}
+@keyframes colAnimate {
+  0% { 
+      width: 10px;  
+      background-color: green;
+  }
+  50% {
+    background-color: yellow;
+  }
+  80% {
+    background-color: red;
+  }
+  100% { 
+    width: 400px;  
+    background-color: blue;
+    border-radius: 15px;
+  }
+}
+@keyframes fontAnimation {
+  form { 
+   font-size: 20px;  
+  }
+  to { 
+   font-size: 40px;  
+  }
+}
+( @keyframes colorAnimate {
+  from {
+    background-color: green;
+  }
+  to{
+    background-color: blue;
+  }
+} )
+/* h1 {
+  background-color: yellow;
+  border: 2px solid black;
+}
+@media (width: 400px) {
+  h1 {
+    background-color: red;
+    color:white;
+  }
+  div {
+    height: 100px;
+    width:100px;
+    background-color: blue;
+  }
+}
+@media (min-width: 500px) {
+  h1 {
+    background-color: greenyellow;
+  }
+}
+@media (max-width: 300px) {
+  h1 {
+    background-color: brown;
+  }
+}
+@media (min-width: 600px) and (max-width:800px){
+  h1 {
+    background-color: magenta;
+  }
+}
+@media (orientation:landscape) {
+  h1 {
+    background-color: aqua;
+    color:brown;
+  }
+} 
+/* .card {
+  width: 400px;
+  border: 2px solid black;
+  border-radius: 25px;
+  padding: 10px;
+  margin: 10px;
+}
+img {
+  width:100%;
+  border-radius:25px;
+}
+h2 {
+  color: #d56f3e;
+}
+span {
+  color:#9d6f24;
+}
+h4 {
+  text-align: right; 
+  color: #3c787e;
+}
+#pic {
+  display:flex;
+  justify-content: space-evenly;
+}
+@media (max-width: 375px) { 
+  #pets {
+    flex-wrap: wrap;
+  }
+} 
+/* .card {
+  width: 400px;
+  border: 2px solid black;
+  border-radius: 25px;
+  padding: 10px;
+  margin: 10px;
+}
+
+img {
+  width: 100%;
+  border-radius: 25px;
+}
+
+h2 {
+  color: #d56f3e;
+}
+
+span {
+  color: #9d6f24;
+}
+
+h4 {
+  text-align: right;
+  color: #3c787e;
+}
+
+#pets {
+  display: flex;
+  justify-content: space-evenly;
+} 
+/* .box {
+  height: 150px;
+  width: 150px;
+  border: 2px solid black;
+  background-color: pink;
+}
+.one {
+  background-color: aquamarine;
+  position: relative;
+  z-index: -1;
+}
+.two {
+  background-color: darksalmon;
+  position: relative;
+  bottom: 50px;
+  z-index: -2;
+} 
+/* body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #e0e0e0;
+}
+.traffic-light {
+  width: 120px;
+  height: 320px;
+  background-color: #333;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+.light {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin: 0 auto;
+  background-color: #111;
+  box-shadow: inset 0 0 10px rgba(0,0,0,0.7);
+}
+.red {
+  background-color: red;
+}
+.yellow {
+  background-color: yellow;
+}
+.green {
+  background-color: green;
+} 
+/* h1 {
+  .noto-sans-nabataean-regular {
+  font-family: "Noto Sans Nabataean", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+} */
